@@ -3,3 +3,7 @@ import Math302.Exercise1_1_1
 import Math302.Exercise6_1_4a
 import Math302.Exercise6_1_4b
 import Math302.Exercise6_1_4c
+import Math302.Exercise6_1_23a
+import Math302.Exercise6_1_23b
+import Math302.Exercise6_1_23c
+import Math302.Exercise6_1_23d
